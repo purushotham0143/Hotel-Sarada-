@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunch Menu</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+            color: #333;
+        }
+
+        /* Menu container */
+        .menu-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        /* Menu card */
+        .menu-card {
+            background-color: white;
+            width: 240px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+            padding: 15px;
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 140px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .menu-card h3 {
+            margin: 10px 0 5px;
+            color: #222;
+        }
+
+        .price {
+            font-size: 16px;
+            font-weight: bold;
+            color: green;
+            margin: 8px 0;
+        }
+
+        /* Curry list */
+        .curry-list {
+            text-align: left;
+            font-size: 13px;
+            margin: 10px 0;
+            padding-left: 10px;
+        }
+
+        .curry-list li {
+            margin-bottom: 4px;
+        }
+
+        .cart-btn {
+            background-color: palevioletred;
+            color: black;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .cart-btn:hover {
+            background-color: #e75480;
+        }
+         /* Footer */
+        footer {
+            background-color: rgb(90, 130, 20);
+            color: white;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .footer-box h3 {
+            margin-bottom: 10px;
+        }
+
+        .footer-box p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Lunch Menu</h1>
+
+    <div class="menu-container">
+
+        <!-- Meals -->
+        <div class="menu-card">
+            <img src="./Images/Luch/meals.jpg" alt="Meals">
+            <h3>Meals</h3>
+
+            <ul class="curry-list">
+                <li>Sambar</li>
+                <li>Rasam</li>
+                <li>Vegetable Curry</li>
+                <li>Curd</li>
+                <li>Pickle & Papad</li>
+            </ul>
+
+            <p class="price">Half Meals – ₹80</p>
+            <p class="price">Full Meals – ₹120</p>
+
+            <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- Chicken Curry -->
+        <div class="menu-card">
+            <img src="./Images/Luch/chicken.jpg" alt="Chicken Curry">
+            <h3>Chicken Curry</h3>
+            <p class="price">₹150</p>
+            <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- Fish Curry -->
+        <div class="menu-card">
+            <img src="./Images/Luch/fish.jpg" alt="Fish Curry">
+            <h3>Fish Curry</h3>
+            <p class="price">₹160</p>
+            <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- Dal Rice -->
+        <div class="menu-card">
+            <img src="./Images/Luch/dal.jpg" alt="Veg Curry">
+            <h3>Dal Rice</h3>
+            <p class="price">₹50</p>
+            <button class="cart-btn">Add to Cart</button>
+        </div>
+         <!-- Sambar -->
+         <div class="menu-card">
+            <img src="./Images/Luch/sambar.jpg" alt="Veg Curry">
+            <h3>Sambar</h3>
+            <p class="price">₹30</p>
+            <button class="cart-btn">Add to Cart</button>
+         </div>
+
+    </div>
+    <!-- footer  -->
+
+            <footer>
+        <div class="footer-content">
+
+            <div class="footer-box">
+                <h3>Our Restaurant</h3>
+                <p>Fresh & tasty food</p>
+                <p>Traditional recipes</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>📞 +91 9949568963</p>
+                <p>📧 food@restaurant.com</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Location</h3>
+                <p>Hyderabad, India</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Restaurant. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

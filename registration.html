@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reg</title>
+    <style>
+        body{
+            background-color: royalblue;
+        }
+        .reg{
+            background-color: white;    
+            width: 350px;
+            height: 400px;          
+            margin: auto;
+            margin-top: 50px;
+            text-align: center;
+            border-radius: 10px;
+            padding:10px;  
+        }
+        .name{
+            width:95%;
+            padding:3px;
+
+        }
+        .button{
+            background-color:rgb(32, 231, 32);
+            color:black;
+            padding: 10px;
+            border-radius: 5px;
+            width:95%
+           
+        }
+        .id{
+            padding:3px;
+        }
+        .sign{
+            margin:auto;
+        
+            text-align: center;
+            color: white;
+        }
+        h1 {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color:blue;
+}
+
+h1::before,
+h1::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid #000;
+  margin: 0 10px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="reg">
+        <h1>Register</h1>
+        <p>Create Your account it's free and only takes a minute</p>
+        <input type="text" placeholder="First Name" class="id">
+        <input type="text" placeholder="Last Name" class="id" ><br><br>
+        <input type="email" placeholder="Email" class="name"><br><br>
+        <input type="password" placeholder="Password" class="name"><br><br>
+        <input type="password" placeholder="Confirm Password" class="name"><br><br>
+        <label>
+            <input type="checkbox" title="Agree to Terms of Use and Privacy Policy">
+            I agree to the <span style="color:green;">Terms of Use & Privacy Policy</span><br><br>
+        <button type="submit" class="button">Register</button>
+
+
+
+
+    </div><br>
+    <p class="sign">Already have an account?<a href="./signin.html">Sign in</a></p>
+    
+</body>
+</html>

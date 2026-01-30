@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <style>
+    
+    * {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #b7d7e8;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-card {
+  width: 900px;
+  background: #fff;
+  border-radius: 16px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* LEFT */
+.form-section {
+  width: 50%;
+  padding: 50px;
+}
+
+.form-section h1 {
+  margin-bottom: 30px;
+  color: #24456b;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #eef6fb;
+  border-radius: 30px;
+  padding: 12px 18px;
+  margin-bottom: 18px;
+}
+
+.input-group .icon {
+  margin-right: 10px;
+  font-size: 16px;
+  opacity: 0.6;
+}
+
+.input-group input,
+.input-group textarea {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+
+.textarea {
+  border-radius: 20px;
+}
+
+.textarea textarea {
+  height: 90px;
+  resize: none;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 30px;
+  background: #00b7d6;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #009bb6;
+}
+
+/* RIGHT */
+.illustration-section {
+  width: 50%;
+  background: linear-gradient(135deg, #f0f8ff 60%, #ffffff 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.illustration-section img {
+  width: 80%;
+  max-width: 300px;
+  
+
+}
+
+  </style>
+</head>
+<body>
+
+<div class="page">
+  <div class="contact-card">
+
+    <!-- Left side -->
+    <div class="form-section">
+      <h1>Contact us</h1>
+
+      <div class="input-group">
+        <span class="icon">👤</span>
+        <input type="text" placeholder="Name">
+      </div>
+
+      <div class="input-group">
+        <span class="icon">✉️</span>
+        <input type="email" placeholder="Email">
+      </div>
+
+      <div class="input-group textarea">
+        <textarea placeholder="Message"></textarea>
+      </div>
+
+      <button class="btn">Send Message</button>
+    </div>
+
+    <!-- Right side -->
+    <div class="illustration-section">
+      <img src="./Images/Luch/contact.webp" alt="Illustration">
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
